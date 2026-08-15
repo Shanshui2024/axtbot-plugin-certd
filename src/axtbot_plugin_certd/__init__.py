@@ -8,7 +8,7 @@ from .server import router as _certd_router
 
 __meta__ = PluginMetadata(
     name="Certd证书通知",
-    version="1.0.0",
+    version="1.0.1",
     author="Shanshui2024",
     description="接收 Certd 自定义 webhook 推送，把证书通知转发到指定 QQ 群",
     official=False,

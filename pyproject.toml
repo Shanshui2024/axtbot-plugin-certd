@@ -1,6 +1,6 @@
 [project]
 name = "axtbot-plugin-certd"
-version = "1.0.0"
+version = "1.0.1"
 description = "AxTBot 插件：接收 Certd 自定义 webhook 推送并转发证书通知到指定 QQ 群"
 authors = [
     {name = "Shanshui2024", email = "shanshui@shanshui.site"},

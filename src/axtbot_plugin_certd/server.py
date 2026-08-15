@@ -30,7 +30,7 @@ from app.modules import logger
 from . import notify
 from .config import config
 
-router = APIRouter(prefix="/notify", tags=["CertdNotify"])
+router = APIRouter(prefix="/notify", tags=["Notify"])
 
 
 # ============================================================
